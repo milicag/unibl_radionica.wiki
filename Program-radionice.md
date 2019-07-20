@@ -2,6 +2,8 @@
 
 Na Univerzitetu u Banjaluci. Po dogovoru sa Petrom.
 
+Webinar link?
+
 # Vrijeme
 
 Blok od 3 dana u periodu od 10. do 27. septembra. Utanačiti sa Petrom i Dinom.
