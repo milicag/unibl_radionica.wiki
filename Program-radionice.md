@@ -49,7 +49,7 @@ Blok od 3 dana u periodu od 10. do 27. septembra. Utanačiti sa Petrom i Dinom.
 
 * 14:00 - 15:30 ML III
 * 15:30 - 16:00 Pauza/Diskusija
-* 16:00 - 17:30 ML IV
+* 16:00 - 17:30 ML IV (Ili da ostavimo za nekakvu socijalizaciju, ako bude postojao sponzor)
  
 
 
