@@ -1,0 +1,1 @@
+mg treba dodati instruckije za instalaciju softvera za svaki dan (za windows).
