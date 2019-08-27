@@ -11,6 +11,8 @@ Webinar link će takodje uslijediti uskoro.
 ***
 # Program
 
+Svaki dan uz registraciju i instalaciju softvera ce se sluziti kafa? (Petre, da li je ovo tacno?)
+
 ## Dan 1 (Milica)
 
 8:00 - 9:00 Registracija/Instalacija softvera
@@ -27,7 +29,7 @@ Webinar link će takodje uslijediti uskoro.
 
 ## Dan 2 (Milica)
 
-8:00 - 9:00 Kafa/Instalacija softvera
+8:00 - 9:00 Instalacija softvera
 
 * 9:00 - 10:30 Osnove modelovanja i simulacije u Python-u
 * 10:30 - 11:00 Pauza/Diskusija
@@ -41,7 +43,7 @@ Webinar link će takodje uslijediti uskoro.
 
 ## Dan 3 (Dino)
 
-8:00 - 9:00 Kafa/Instalacija softvera
+8:00 - 9:00 Instalacija softvera
 
 * 9:00 - 10:30 ML I
 * 10:30 - 11:00 Pauza/Diskusija
