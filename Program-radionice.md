@@ -1,12 +1,12 @@
 # Lokacija
 
-Na Univerzitetu u Banjaluci. Po dogovoru sa Petrom.
+Na Univerzitetu u Banjaluci. Tačna lokacija će uskoro biti objavljena.
 
-Webinar link?
+Webinar link će takodje uslijediti uskoro.
 
-# Vrijeme
+# Kada
 
-Blok od 3 dana u periodu od 10. do 27. septembra. Utanačiti sa Petrom i Dinom.
+18. - 20. 9. 2019. 
 
 ***
 # Program
