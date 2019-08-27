@@ -6,7 +6,7 @@ Webinar link će takodje uslijediti uskoro.
 
 # Kada
 
-18. - 20. 9. 2019. 
+18\. - 20\. septembar 2019\. 
 
 ***
 # Program
