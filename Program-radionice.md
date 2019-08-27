@@ -13,7 +13,7 @@ Webinar link će takodje uslijediti uskoro.
 
 ## Dan 1 (Milica)
 
-8:00 - 9:00 Registracija/Instalacija software-a
+8:00 - 9:00 Registracija/Instalacija softvera
 
 * 9:00 - 10:30 Osnove programskog jezika [Python](https://www.python.org/)
 * 10:30 - 11:00 Pauza/Diskusija
@@ -27,7 +27,7 @@ Webinar link će takodje uslijediti uskoro.
 
 ## Dan 2 (Milica)
 
-8:00 - 9:00 Instalacija software-a
+8:00 - 9:00 Kafa/Instalacija softvera
 
 * 9:00 - 10:30 Osnove modelovanja i simulacije u Python-u
 * 10:30 - 11:00 Pauza/Diskusija
@@ -41,7 +41,7 @@ Webinar link će takodje uslijediti uskoro.
 
 ## Dan 3 (Dino)
 
-8:00 - 9:00 Instalacija software-a
+8:00 - 9:00 Kafa/Instalacija softvera
 
 * 9:00 - 10:30 ML I
 * 10:30 - 11:00 Pauza/Diskusija
