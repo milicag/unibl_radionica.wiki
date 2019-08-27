@@ -50,8 +50,7 @@ Webinar link će takodje uslijediti uskoro.
 12:30 - 14:00 Pauza za ručak
 
 * 14:00 - 15:30 ML III
-* 15:30 - 16:00 Pauza/Diskusija
-* 16:00 - 17:30 ML IV (Ili da ostavimo za nekakvu socijalizaciju, ako bude postojao sponzor)
+* 15:30 - 19:30 Druženje
  
 
 
