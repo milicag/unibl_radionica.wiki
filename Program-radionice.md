@@ -11,8 +11,6 @@ Webinar link će takodje uslijediti uskoro.
 ***
 # Program
 
-Svaki dan uz registraciju i instalaciju softvera ce se sluziti kafa? (Petre, da li je ovo tacno?)
-
 
 ## Dan 1 (Dino)
 
