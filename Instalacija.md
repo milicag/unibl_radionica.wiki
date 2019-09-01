@@ -1,13 +1,14 @@
 ## Git
 
-
+Napraviti nalog na Github-u
 
 ## Python
 
 
+## Klonirati repozitorij
 
 
-## Dan 2
+## Dan 3
 
 Za napredne - Modelica:
 
