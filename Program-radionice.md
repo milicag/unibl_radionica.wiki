@@ -13,7 +13,25 @@ Webinar link će takodje uslijediti uskoro.
 
 Svaki dan uz registraciju i instalaciju softvera ce se sluziti kafa? (Petre, da li je ovo tacno?)
 
-## Dan 1 (Milica)
+
+## Dan 1 (Dino)
+
+
+8:00 - 9:00 Instalacija softvera
+
+* 9:00 - 10:30 ML I
+* 10:30 - 11:00 Pauza/Diskusija
+* 11:00 - 12:30 ML II
+
+12:30 - 14:00 Pauza za ručak
+
+* 14:00 - 15:30 ML III
+* 15:30 - 16:00 Pauza/Diskusija
+* 16:00 - 17:30 ML IV
+
+
+## Dan 2 (Milica)
+
 
 8:00 - 9:00 Registracija/Instalacija softvera
 
@@ -27,7 +45,9 @@ Svaki dan uz registraciju i instalaciju softvera ce se sluziti kafa? (Petre, da 
 * 15:30 - 16:00 Pauza/Diskusija
 * 16:00 - 17:30 Primjer analize podataka sa senzora kvaliteta vazduha u Banjaluci
 
-## Dan 2 (Milica)
+
+## Dan 3 (Milica)
+
 
 8:00 - 9:00 Instalacija softvera
 
@@ -39,20 +59,9 @@ Svaki dan uz registraciju i instalaciju softvera ce se sluziti kafa? (Petre, da 
 
 * 14:00 - 15:30 Osnove programskog jezika za modelovanje [Modelica](https://www.modelica.org/)
 * 15:30 - 16:00 Pauza/Diskusija
-* 16:00 - 17:30 Primjeri korištenja [Modelica biblioteke za zgradarstvo](https://simulationresearch.lbl.gov/modelica/) 
+* 16:00 - 17:30 Primjeri korištenja [Modelica biblioteke za zgradarstvo](https://simulationresearch.lbl.gov/modelica/)
+* 17:30 - 19:30 Druženje
 
-## Dan 3 (Dino)
-
-8:00 - 9:00 Instalacija softvera
-
-* 9:00 - 10:30 ML I
-* 10:30 - 11:00 Pauza/Diskusija
-* 11:00 - 12:30 ML II
-
-12:30 - 14:00 Pauza za ručak
-
-* 14:00 - 15:30 ML III
-* 15:30 - 19:30 Druženje
  
 
 
