@@ -14,7 +14,7 @@ Webinar link će takodje uslijediti uskoro.
 ## Dan 1 (Dino)
 
 
-8:00 - 9:00 [Uvodna prezentacija, Milica, Dino](https://docs.google.com/presentation/d/1Shv1THuu773JgSvsU5v6WZhrhaaUm9kHFoZsQSG9cYQ/edit?usp=sharing)
+8:00 - 9:00 [Uvodna prezentacija, Milica, Dino, Petar](https://docs.google.com/presentation/d/1Shv1THuu773JgSvsU5v6WZhrhaaUm9kHFoZsQSG9cYQ/edit?usp=sharing)
 
 * 9:00 - 10:30 ML I
 * 10:30 - 11:00 Pauza/Diskusija
