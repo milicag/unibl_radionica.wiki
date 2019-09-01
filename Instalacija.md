@@ -1,4 +1,11 @@
-mg treba dodati instruckije za instalaciju softvera za svaki dan (za windows).
+## Git
+
+
+
+## Python
+
+
+
 
 ## Dan 2
 
