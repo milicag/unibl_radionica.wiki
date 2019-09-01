@@ -4,6 +4,11 @@ Napraviti nalog na Github-u
 
 ## Python
 
+Instaliraj Python putem anakonda paketa: https://docs.anaconda.com/anaconda/install/windows/
+
+Da li je jupyter notebook instaliran? Pokušaj komandu:
+
+`jupyter notebook`
 
 ## Klonirati repozitorij
 
