@@ -42,6 +42,6 @@ Za one koji su spremni da privremeno napuste Windows:
 
 * Virtual Box (besplatna verzija): [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
-* Ubuntu (besplatni download): [https://ubuntu.com/download/desktop](`https://ubuntu.com/download/desktop`)
+* Ubuntu (besplatni download): [https://ubuntu.com/download/desktop](https://ubuntu.com/download/desktop)
 
 * [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
