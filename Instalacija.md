@@ -42,9 +42,7 @@ Ko zeli moze koristiti i jupyter notebook:
 
 1. Kloniraj [https://github.com/LBNL-ETA/MSWH](https://github.com/LBNL-ETA/MSWH) repozitorij prema uputstvima na `readme` fajlu tog repozitorija.
 
-1. Instaliraj MSWH prema uputstvima i istrazi primjere u jupyter notebook fajlovima, kao i [Django](https://www.djangoproject.com) aplikaciju.
-
-1. Pokreni jupyter lab
+1. Instaliraj MSWH prema uputstvima i istrazi primjere u jupyter notebook fajlovima uz pomoc jupyter lab-a, kao i [Django](https://www.djangoproject.com) aplikaciju.
 
 ## Modelica alati
 
@@ -57,3 +55,7 @@ Za one koji su spremni da privremeno napuste Windows:
 * Ubuntu (besplatni download): [https://ubuntu.com/download/desktop](https://ubuntu.com/download/desktop)
 
 * [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+
+* [Dymola Trial](https://www.3ds.com/products-services/catia/products/dymola/trial-version/)
+
+* Open Modelica
