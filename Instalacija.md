@@ -52,7 +52,7 @@ Za one koji su spremni da privremeno napuste Windows, sto vjerovatno necemo stic
 
 Instaliraj Ubuntu virtuelnu masinu koristeci, na primjer, Virtual Box
 
-* Virtual Box (besplatna verzija): [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+* VMware (besplatna verzija): [https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
 
 * Ubuntu (besplatni download): [https://ubuntu.com/download/desktop](https://ubuntu.com/download/desktop)
 
