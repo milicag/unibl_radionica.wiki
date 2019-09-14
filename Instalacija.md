@@ -1,14 +1,14 @@
 # Dan 2
 
-Napravi nalog na Github-u
+1. Napravi nalog na Github-u
 
-Instaliraj Python programski jezik putem Anakonda paketa: `https://www.anaconda.com/distribution/#windows` (64 bit instalacija za Windows ili sistem koji imate na racunaru)
+1. Instaliraj Python programski jezik putem Anakonda paketa: `https://www.anaconda.com/distribution/#windows` (64 bit instalacija za Windows ili sistem koji imate na racunaru)
 
-Instaliraj git: `https://git-scm.com/downloads` (bice korak za instalaciju tekst editora - izaberi Atom)
+1. Instaliraj git: `https://git-scm.com/downloads` (bice korak za instalaciju tekst editora - izaberi Atom)
 
-Instaliraj text editor, ako vec nisi putem git instalacije
+1. Instaliraj text editor, ako vec nisi putem git instalacije
 
-Korak koji cemo danas preskociti, a ko se upusti u vode programiranja u python-u ce ga kad tad trebati:
+1. Korak koji cemo danas preskociti, a ko se upusti u vode programiranja u python-u ce ga kad tad trebati:
 
 * Preporuceno je koristiti virtual environment, da ga instaliras:
 
