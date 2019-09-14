@@ -2,7 +2,7 @@
 
 ## Instaliraj Python
 
-Instaliraj Python putem anakonda paketa: https://docs.anaconda.com/anaconda/install/windows/
+Instaliraj Python putem anakonda paketa: https://www.anaconda.com/distribution/#windows (64 bit instalacija za Windows)
 
 Da li je jupyter notebook instaliran? Pokušaj komandu:
 
