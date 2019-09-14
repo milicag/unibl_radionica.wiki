@@ -11,6 +11,7 @@ pythonbootcamp.info
 Tutorijali:
 
 https://mbe.modelica.university/
+
 OMNotebook ima fine primjere
 
 ## O otvorenom kodu
