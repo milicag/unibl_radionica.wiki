@@ -17,9 +17,9 @@ OMNotebook ima fine primjere
 
 Neko je pisao zavrsni rad na tu temu: https://repozitorij.unipu.hr/islandora/object/unipu:1909/preview
 
-## Alati
+## Biblioteke
 
-(Neki od alata koje LBNL razvija i odrzava)[https://simulationresearch.lbl.gov/tools]
+ModelicaBuildings
 
 
 
