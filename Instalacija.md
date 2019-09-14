@@ -48,14 +48,16 @@ Ko zeli moze koristiti i jupyter notebook:
 
 [Skini Open Modelica softver](https://openmodelica.org/download/download-windows)
 
-Za one koji su spremni da privremeno napuste Windows:
+Za one koji su spremni da privremeno napuste Windows, sto vjerovatno necemo stici u ovoj iteraciji:
+
+Instaliraj Ubuntu virtuelnu masinu koristeci, na primjer, Virtual Box
 
 * Virtual Box (besplatna verzija): [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
 * Ubuntu (besplatni download): [https://ubuntu.com/download/desktop](https://ubuntu.com/download/desktop)
 
-* [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+* [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [Docker first steps](https://docs.docker.com/v17.09/get-started/)
+
+* [Docker with JModelica](https://github.com/lbl-srg/docker-ubuntu-jmodelica)
 
 * [Dymola Trial](https://www.3ds.com/products-services/catia/products/dymola/trial-version/)
-
-* Open Modelica
