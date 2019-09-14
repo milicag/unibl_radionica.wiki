@@ -36,10 +36,10 @@ Pokreni jupyter notebook sa tog foldera:
 
 # Dan 3
 
-Za napredne - Modelica:
+Za one koji su spremni da privremeno napuste Windows:
 
-* Virtual Box (besplatna verzija)
+* Virtual Box (besplatna verzija): `https://www.virtualbox.org/wiki/Downloads`
 
-* Ubuntu (besplatni download)
+* Ubuntu (besplatni download): `https://ubuntu.com/download/desktop`
 
 * [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
