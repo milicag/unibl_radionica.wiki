@@ -2,9 +2,9 @@
 
 1. Napravi nalog na Github-u
 
-1. Instaliraj Python programski jezik putem Anakonda paketa: `https://www.anaconda.com/distribution/#windows` (64 bit instalacija za Windows ili sistem koji imate na racunaru)
+1. Instaliraj Python programski jezik putem Anakonda paketa: [https://www.anaconda.com/distribution/#windows](https://www.anaconda.com/distribution/#windows) (64 bit instalacija za Windows ili sistem koji imate na racunaru)
 
-1. Instaliraj git: `https://git-scm.com/downloads` (bice korak za instalaciju tekst editora - izaberi Atom)
+1. Instaliraj git: [https://git-scm.com/downloads](https://git-scm.com/downloads) (bice korak za instalaciju tekst editora - izaberi Atom)
 
 1. Instaliraj text editor, ako vec nisi putem git instalacije
 
@@ -22,7 +22,7 @@
 
 Da kreiraš lokalnu kopiju ovog repozitorija:
 
-* Kreiraj rašlju repozitorija (Fork, u browser-u) https://github.com/milicag/unibl_radionica
+* Kreiraj rašlju repozitorija (Fork, u browser-u) [https://github.com/milicag/unibl_radionica](https://github.com/milicag/unibl_radionica)
 
 * Kloniraj svoju rašlju repozitorija.
 
@@ -36,10 +36,12 @@ Pokreni jupyter notebook sa tog foldera:
 
 # Dan 3
 
+Kloniraj [https://github.com/LBNL-ETA/MSWH](https://github.com/LBNL-ETA/MSWH) repozitorij.
+
 Za one koji su spremni da privremeno napuste Windows:
 
-* Virtual Box (besplatna verzija): `https://www.virtualbox.org/wiki/Downloads`
+* Virtual Box (besplatna verzija): [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
-* Ubuntu (besplatni download): `https://ubuntu.com/download/desktop`
+* Ubuntu (besplatni download): [https://ubuntu.com/download/desktop](`https://ubuntu.com/download/desktop`)
 
 * [Docker Engine](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
