@@ -40,11 +40,11 @@ Ko zeli moze koristiti i jupyter notebook:
 
 # Dan 3
 
-
-
-1. Poredjenje rjesavanja sistema obicnih diferencijalnih jednacina u nekoliko jezika: [https://en.wikipedia.org/wiki/Lorenz_system
-
 1. Kloniraj [https://github.com/LBNL-ETA/MSWH](https://github.com/LBNL-ETA/MSWH) repozitorij.
+
+1. Instaliraj MSWH prema uputstvima na `readme` fajlu tog repozitorija 
+
+1. Pokreni jupyter lab
 
 ## Modelica alati
 
