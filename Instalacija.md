@@ -30,13 +30,25 @@ Da kreiraš lokalnu kopiju ovog repozitorija:
 
 Materijali sa repozitorija su sad kopirani lokalno u folder sa imenom repozitorija
 
-Pokreni jupyter notebook sa tog foldera:
+Pokreni [jupyter](https://jupyter.org/about) lab sa tog foldera:
+
+`jupyter lab`
+
+Ko zeli moze koristiti i jupyter notebook:
 
 `jupyter notebook`
 
 # Dan 3
 
-Kloniraj [https://github.com/LBNL-ETA/MSWH](https://github.com/LBNL-ETA/MSWH) repozitorij.
+
+
+1. Poredjenje rjesavanja sistema obicnih diferencijalnih jednacina u nekoliko jezika: [https://en.wikipedia.org/wiki/Lorenz_system
+
+1. Kloniraj [https://github.com/LBNL-ETA/MSWH](https://github.com/LBNL-ETA/MSWH) repozitorij.
+
+## Modelica alati
+
+[Skini Open Modelica softver](https://openmodelica.org/download/download-windows)
 
 Za one koji su spremni da privremeno napuste Windows:
 
