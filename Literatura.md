@@ -6,7 +6,12 @@ pythonbootcamp.info
 
 ## Modelica
 
+[Specifikacija programskog jezika](https://www.modelica.org/documents/ModelicaSpec34.pdf/view)
+
+Tutorijali:
+
 https://mbe.modelica.university/
+OMNotebook ima fine primjere
 
 ## O otvorenom kodu
 
@@ -14,8 +19,7 @@ Neko je pisao zavrsni rad na tu temu: https://repozitorij.unipu.hr/islandora/obj
 
 ## Alati
 
-Pregled besplatnih alata u zgradarstvu: EnergyPlus
-Modelica: Modelon, JModelica, Dymola, Open Modelica, Dymola
+(Neki od alata koje LBNL razvija i odrzava)[https://simulationresearch.lbl.gov/tools]
 
 
 
