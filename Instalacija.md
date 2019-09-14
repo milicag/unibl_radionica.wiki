@@ -1,24 +1,28 @@
-## Napravi nalog na Github-u
+# Dan 2
 
-## Instaliraj Python
+Napravi nalog na Github-u
 
-Instaliraj Python putem anakonda paketa: https://www.anaconda.com/distribution/#windows (64 bit instalacija za Windows ili sistem koji imate na racunaru)
+Instaliraj Python programski jezik putem Anakonda paketa: `https://www.anaconda.com/distribution/#windows` (64 bit instalacija za Windows ili sistem koji imate na racunaru)
 
-Instaliraj git: https://git-scm.com/downloads
+Instaliraj git: `https://git-scm.com/downloads` (bice korak za instalaciju tekst editora - izaberi Atom)
 
-Da li je jupyter notebook instaliran? Pokušaj komandu:
+Instaliraj text editor, ako vec nisi putem git instalacije
 
-`jupyter notebook`
+Korak koji cemo danas preskociti, a ko se upusti u vode programiranja u python-u ce ga kad tad trebati:
 
-Da li je git instaliran?
+* Preporuceno je koristiti virtual environment, da ga instaliras:
 
-`pip install git`
+`conda create -n moj_python python=3.7`
+
+* Aktiviraj `moj_python`:
+
+`activate moj_python`
 
 ## Kloniraj repozitorij
 
 Da kreiraš lokalnu kopiju ovog repozitorija:
 
-* Kreiraj rašlju repozitorija (Fork) https://github.com/milicag/unibl_radionica
+* Kreiraj rašlju repozitorija (Fork, u browser-u) https://github.com/milicag/unibl_radionica
 
 * Kloniraj svoju rašlju repozitorija.
 
@@ -30,7 +34,7 @@ Pokreni jupyter notebook sa tog foldera:
 
 `jupyter notebook`
 
-## Dan 3
+# Dan 3
 
 Za napredne - Modelica:
 
