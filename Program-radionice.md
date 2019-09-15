@@ -1,8 +1,16 @@
 # Lokacija
 
-Na Univerzitetu u Banjaluci. Tačna lokacija će uskoro biti objavljena.
+Na Masinskom Fakultetu Univerzitetu u Banjaluci.
 
-Webinar link će takodje uslijediti uskoro.
+# Učešće putem interneta
+
+Milica Grahovac is inviting you to a scheduled Zoom meeting.
+
+Tema: Uni BL Radionica Vrijeme: Sep 18, 2019 08:00 AM Banja Luka Every day, 3 occurrence(s) Sep 18, 2019 08:00 AM Sep 19, 2019 08:00 AM Sep 20, 2019 08:00 AM
+
+Da pristupite webinar-u: https://zoom.us/j/115680729
+
+Meeting ID: 115 680 729 Find your local number (nema BiH, molimo da koristite internet): https://zoom.us/u/ak6QPBFqU
 
 # Kada
 
