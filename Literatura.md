@@ -21,6 +21,13 @@ Neko je pisao zavrsni rad na tu temu: https://repozitorij.unipu.hr/islandora/obj
 ## Biblioteke
 
 ModelicaBuildings
+(https://pypi.org/)[https://pypi.org/]
+
+## Izvori koristeni u materijalima
+
+[https://bitbucket.org/eetd-ees/2014-ees-python-bootcamp/src](https://bitbucket.org/eetd-ees/2014-ees-python-bootcamp/src)
+
+[https://github.com/profjsb/python-bootcamp](https://github.com/profjsb/python-bootcamp)
 
 
 
