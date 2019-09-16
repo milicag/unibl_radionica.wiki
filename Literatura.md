@@ -1,6 +1,6 @@
 ## Python
 
-http://telekomunikacije.etf.rs/predmeti/ot3tm1/nastava/python.pdf
+[http://telekomunikacije.etf.rs/predmeti/ot3tm1/nastava/python.pdf](http://telekomunikacije.etf.rs/predmeti/ot3tm1/nastava/python.pdf)
 
 pythonbootcamp.info
 
