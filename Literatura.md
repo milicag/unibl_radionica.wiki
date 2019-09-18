@@ -24,7 +24,3 @@ OMNotebook ima fine primjere
 
 Neko je pisao zavrsni rad na tu temu: https://repozitorij.unipu.hr/islandora/object/unipu:1909/preview
 
-## Biblioteke
-
-
-
