@@ -4,6 +4,10 @@
 
 pythonbootcamp.info
 
+[https://github.com/profjsb/python-bootcamp](https://github.com/profjsb/python-bootcamp)
+
+Za napredne, nakon ove radionice: [https://github.com/profjsb/python-seminar](https://github.com/profjsb/python-seminar)
+
 ## Modelica
 
 [Specifikacija programskog jezika](https://www.modelica.org/documents/ModelicaSpec34.pdf/view)
@@ -22,12 +26,4 @@ Neko je pisao zavrsni rad na tu temu: https://repozitorij.unipu.hr/islandora/obj
 
 ModelicaBuildings
 (https://pypi.org/)[https://pypi.org/]
-
-## Python tutorials
-
-[https://github.com/profjsb/python-bootcamp](https://github.com/profjsb/python-bootcamp)
-
-Za napredne, nakon ove radionice: [https://github.com/profjsb/python-seminar](https://github.com/profjsb/python-seminar)
-
-
 
