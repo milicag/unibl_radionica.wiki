@@ -24,6 +24,5 @@ Neko je pisao zavrsni rad na tu temu: https://repozitorij.unipu.hr/islandora/obj
 
 ## Biblioteke
 
-ModelicaBuildings
-[https://pypi.org/](https://pypi.org/)
+
 
